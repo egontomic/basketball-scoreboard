@@ -1,22 +1,22 @@
-// Guest part
+// Away part
 
-let scoreGuestEl = document.getElementById("guest-score-el")
+let scoreAwayEl = document.getElementById("away-score-el")
 
-let guestCount = 0
+let awayCount = 0
 
-function addOneGuest() {
-    guestCount += 1
-    scoreGuestEl.textContent = guestCount
+function addOneAway() {
+    awayCount += 1
+    scoreAwayEl.textContent = awayCount
 }
 
-function addTwoGuest() {
-    guestCount += 2
-    scoreGuestEl.textContent = guestCount
+function addTwoAway() {
+    awayCount += 2
+    scoreAwayEl.textContent = awayCount
 }
 
-function addThreeGuest() {
-    guestCount += 3
-    scoreGuestEl.textContent = guestCount
+function addThreeAway() {
+    awayCount += 3
+    scoreAwayEl.textContent = awayCount
 }
 
 // Home part
